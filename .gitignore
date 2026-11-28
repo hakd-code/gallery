@@ -12,3 +12,5 @@ Thumbs.db
 
 # 打包的zip版本包
 gallery-v*.zip
+.prisma-composer/
+.alchemy/

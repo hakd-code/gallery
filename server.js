@@ -1,7 +1,8 @@
 // 图片分享系统 —— 入口
 import { createApp } from './src/app.js';
+import service from './service.mjs';
 
-const PORT = Number(process.env.PORT || 3100);
+const PORT = service.port();
 const HOST = process.env.HOST || '0.0.0.0';
 const app = createApp();
 
